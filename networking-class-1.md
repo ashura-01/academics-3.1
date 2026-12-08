@@ -2,4 +2,5 @@
 aliases:
 tags:
 cssclasses:
+date:
 ---
