@@ -27,3 +27,12 @@ there are five classes: A, B, C, D, E
 **Unicast Address:** One source to one destination (A,B & C)
 **Multicast Address:** One source to a group of destination (D)
 
+![[Drawing 2026-12-08 23.54.27.excalidraw]]
+### Network Prefix
+
+**Class A:** 8 bits long
+**Class B**: 16 bits long
+**Class C**: 32 bits long
+
+>[!important] Network address
+>The first address in the blcok is the one assigned to the organix
