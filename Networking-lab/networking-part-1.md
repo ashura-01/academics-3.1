@@ -9,4 +9,17 @@ Date: 2026-12-08
 ### IPv4 addressing
 
 - 32 bit binary address
-- two types
+- Two types 
+	1. classful
+	2. classless
+### Classful IP addressing
+
+there are five classes: A, B, C, D, E
+
+| name        | property                                | range     |
+| ----------- | --------------------------------------- | --------- |
+| **Class A** | First byte in binary starts with `0`    | `0-127`   |
+| **Class B** | First byte in binary starts with `10`   | `128-91`  |
+| **Class C** | First byte in binary starts with `110`  | `192-223` |
+| **Class D** | First byte in binary starts with `1110` | `224-239` |
+| **Class E** | First byte in binary starts with `1111` | `240-255` |
