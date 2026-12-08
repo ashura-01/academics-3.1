@@ -36,4 +36,15 @@ there are five classes: A, B, C, D, E
 
 >[!important] Network address
 >The first address in the blcok is the one assigned to the organix
->
+
+![[Pasted image 20261209000701.png]]
+
+#### NetID & HostID
+
+- **Class A:** `0.`0.0.0 -> `127.`255.255.255
+- **Class B:** `128.0.`0.0 -> `191.255.`255.255
+- **Class C:** `192.0.0`.0  -> `223.255.255`.255
+
+**Class A:** 128 blocks -> each block has $2^24$
+**Class B**: 16 bits long
+**Class C**: 32 bits long
