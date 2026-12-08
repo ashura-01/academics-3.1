@@ -20,21 +20,8 @@
               "icon": "lucide-file",
               "title": "networking-part-1"
             }
-          },
-          {
-            "id": "9959a4742302fe85",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Drawing 2026-12-08 23.59.53.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-08 23.59.53.excalidraw"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -187,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Excalidraw/Drawing 2026-12-08 23.59.53.excalidraw.md",
+                "file": "Networking-lab/networking-part-1.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -226,10 +213,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "9959a4742302fe85",
+  "active": "e6a7418bb7243c0f",
   "lastOpenFiles": [
-    "Networking-lab/networking-part-1.md",
     "Excalidraw/Drawing 2026-12-08 23.59.53.excalidraw.md",
+    "Networking-lab/networking-part-1.md",
     "README.md",
     "Excalidraw/Drawing 2026-12-08 23.54.27.excalidraw.md",
     "test.md",
