@@ -4,6 +4,7 @@
   "showViewHeader": false,
   "showRibbon": true,
   "theme": "obsidian",
-  "baseFontSizeAction": true,
-  "baseFontSize": 17
+  "enabledCssSnippets": [
+    "center-excalidraw"
+  ]
 }

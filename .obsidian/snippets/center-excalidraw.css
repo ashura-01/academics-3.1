@@ -1,0 +1,14 @@
+/* Force the parent wrapper to behave as a block element, only when it contains Excalidraw */
+span.internal-embed:has(div.excalidraw-embedded-img),
+div.internal-embed:has(div.excalidraw-embedded-img) {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+}
+
+/* Center the Excalidraw container itself */
+div.excalidraw-embedded-img {
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}

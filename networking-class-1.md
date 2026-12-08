@@ -1,6 +1,0 @@
----
-aliases:
-tags:
-cssclasses:
-date:
----

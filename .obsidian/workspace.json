@@ -4,24 +4,35 @@
     "type": "split",
     "children": [
       {
-        "id": "5386d1996678a561",
+        "id": "1c414edde0423efd",
         "type": "tabs",
         "children": [
           {
-            "id": "a55bc71658ff215e",
+            "id": "c56afcd821ce6a97",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "networking-class-1.md",
+                "file": "SOUL.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "networking-class-1"
+              "title": "SOUL"
+            }
+          },
+          {
+            "id": "aeec6d6d7c00b01b",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -56,7 +67,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#capabilities",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -174,7 +185,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "networking-class-1.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -189,8 +199,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ],
@@ -198,10 +208,11 @@
       }
     ],
     "direction": "horizontal",
-    "width": 293.8828125
+    "width": 307.46875
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-excalidraw-plugin:New drawing": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -209,58 +220,58 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:New drawing": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a55bc71658ff215e",
+  "active": "aeec6d6d7c00b01b",
   "lastOpenFiles": [
-    "Networking-lab/networking.md",
-    "networking-class-1.md",
-    "Networking-lab",
-    "database/normalization.md",
-    "DSD/06 - RAM (Memory & Programmable Logic - Part 2).md",
-    "DSD/07 - Analytical Questions and Answers (ROM, RAM, PLA).md",
-    "DSD/05 - ROM and PLA (Memory & Programmable Logic - Part 1).md",
-    "DSD/DSD_Lecture9_ControlLogicDesign/DSD Lecture 9 - Control Logic Design.md",
-    "DSD/DSD_Lecture9_ControlLogicDesign/attachments/23_ex2_pla_block_diagram.jpg",
-    "DSD/DSD_Lecture9_ControlLogicDesign/attachments/10_ex1_state_diagram_alt_design.jpg",
-    "DSD/DSD_Lecture9_ControlLogicDesign/attachments/05_microprogram_control_logic.jpg",
-    "DSD/DSD_Lecture9_ControlLogicDesign/attachments/19_ex2_data_processor.jpg",
-    "DSD/DSD_Lecture9_ControlLogicDesign/attachments/02_one_ff_per_state_method.jpg",
-    "DSD/DSD_Lecture9_ControlLogicDesign/attachments/14_ex1_binary_microprogram_table.jpg",
-    "DSD/DSD_Lecture9_ControlLogicDesign/attachments/20_ex2_jk_excitation_table.jpg",
-    "DSD/DSD_Lecture9_ControlLogicDesign/attachments/18_ex2_state_diagram.jpg",
-    "DSD/DSD_Lecture9_ControlLogicDesign/attachments/07_ex1_data_processor.jpg",
-    "DSD/DSD_Lecture9_ControlLogicDesign/attachments/09_ex1_flowchart_and_state_diagram.jpg",
-    "DSD/DSD_Lecture9_ControlLogicDesign/attachments",
-    "DSD/DSD_Lecture9_ControlLogicDesign",
-    "DSD/DSD_Lecture9_ControlLogicDesign.zip",
-    "DSD/dsd_notes/DSD_Lecture10_Control_Logic_Design.md",
-    "DSD/dsd_notes/attachments",
-    "DSD/dsd_notes/Index.md",
-    "DSD/dsd_notes/Quick_Reference.md",
-    "DSD/dsd_notes",
-    "DSD/DSD_Lecture10_Notes.zip",
-    "DSD/dsd_notes_lecture10/Quick_Reference.md",
-    "DSD/dsd_notes_lecture10/DSD_Lecture10_Control_Logic_Design.md",
-    "DSD/dsd_notes_lecture10/attachments",
-    "DSD/dsd_notes_lecture10/Index.md",
-    "DSD/dsd_notes_lecture10",
-    "DSD/dsd_notes-chapter9/DSD_Lecture10_Control_Logic_Design.md",
-    "Econimics & accounting/Economics_Exam_Pack_Obsidian/Economics_Exam_Crash_Notes.md",
-    "Econimics & accounting/econ_vault/attachments",
-    "Econimics & accounting/econ_vault/Economics Exam Notes.md",
-    "Econimics & accounting/Economics_Exam_Pack_Obsidian/attachments/README.md",
-    "Econimics & accounting/Economics_Exam_Pack/Economics_Exam_Crash_Notes.md",
-    "MNM/Lecture6_Memory_Interfacing/Lecture 6 - Memory Interfacing.md",
-    "Excalidraw/Drawing 2026-10-19 23.40.50.excalidraw.md",
-    "database/transaction.md",
-    "Excalidraw/Drawing 2026-10-20 14.10.13.excalidraw.md",
-    "Excalidraw/Drawing 2026-10-19 23.11.22.excalidraw.md",
-    "database/RAID.md",
-    "Excalidraw/Drawing 2026-10-17 18.44.43.excalidraw.md",
-    "Excalidraw/Drawing 2026-10-19 23.03.05.excalidraw.md",
-    "sap-archi.canvas"
+    "SOUL.md",
+    "test.md",
+    "openID SSRF Basics.md",
+    "web_exploitation/JWT-Basics.md",
+    "Excalidraw/Drawing 2026-11-24 02.03.12.excalidraw.md",
+    "Excalidraw/Drawing 2026-11-21 15.47.02.excalidraw.md",
+    "Excalidraw/Drawing 2026-11-21 16.09.59.excalidraw.md",
+    "web_exploitation/csrf-notes.md",
+    "JWT-basics.md",
+    "web_exploitation/API-security.md",
+    "cyberbnagls/vAPI-writeup.md",
+    "cyberbnagls/DVAPI-writeup.md",
+    "password cracking/credential-hunting-linux.md",
+    "password cracking/windows/Attacking Active Directory and NTDS.dit.md",
+    "Excalidraw/active-dectory-auth-basic.excalidraw.md",
+    "solved labs/orion_htb.md",
+    "password cracking/windows/Attacking Windows Credential Manager.md",
+    "password cracking/windows/Attacking SAM, SYSTEM, and SECURITY.md",
+    "password cracking/windows/Attacking_LSASS.md",
+    "password cracking/windows",
+    "password cracking/custom wodlists & rules.md",
+    "password cracking/windows/windows_auth_system.md",
+    "Excalidraw/lsassexcalidraw.md",
+    "password cracking/Password_attacks_on_network_services.md",
+    "Excalidraw",
+    "conflict-files-obsidian-git.md",
+    "web_exploitation/s3 bucket takeover.md",
+    "password cracking/Cracking Protected Archives.md",
+    "LSASS_compnents.canvas",
+    "0/winlogon.canvas",
+    "password cracking",
+    "CTF",
+    "0/Pasted image 20260826180222.png",
+    "0/Pasted image 20260826175647.png",
+    "0/Pasted image 20260826172819.png",
+    "0/Pasted image 20260824131157.png",
+    "portswigger/csrf",
+    "portswigger",
+    "0/Pasted image 20260819003538.png",
+    "0/Pasted image 20260819003353.png",
+    "0/Pasted image 20260819000250.png",
+    "0/Pasted image 20260819000242.png",
+    "AI & Agent/LLM application architecture.md.tmp.20358.bf988245e0d8",
+    "0/Pasted image 20260803172120.png",
+    "urls.txt",
+    "live_hosts.txt",
+    "0/Pasted image 20260728133438.png",
+    "File Transfers"
   ]
 }
