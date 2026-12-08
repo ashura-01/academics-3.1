@@ -53,6 +53,10 @@ there are five classes: A, B, C, D, E
 >the outside world recognizes a network via **network address**. the **network address** is the beginning address of each block. it can be found by applying the default mask to any of the IP addresses in the block.
 >
 
+>
+>**Default mask** retains the netid of the block & sets the hostID to zero. mask is 32-bit binary number that gives the 1st address in the block when bitwise ANDED with an address in the block
+>
+
 
 
 
