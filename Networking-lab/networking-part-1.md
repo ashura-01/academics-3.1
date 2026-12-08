@@ -45,6 +45,21 @@ there are five classes: A, B, C, D, E
 - **Class B:** `128.0.`0.0 -> `191.255.`255.255
 - **Class C:** `192.0.0`.0  -> `223.255.255`.255
 
-**Class A:** 128 blocks -> each block has $2^24$
-**Class B**: 16 bits long
-**Class C**: 32 bits long
+**Class A:** 128 blocks -> each block has ->  **$2^{24}$** addresses
+**Class B**: 16384 blocks -> each block has  -> $2^{16}$ addresses 
+**Class C**: 2097152 blocks -> each block has -> $2^8$ addresses
+
+>
+>the outside world recognizes a network via **network address**. the **network address** is the beginning address of each block. it can be found by applying the default mask to any of the IP addresses in the block.
+>
+
+
+
+
+
+
+
+
+
+
+
