@@ -3,5 +3,6 @@
   "showInlineTitle": false,
   "attachmentFolderPath": "0",
   "alwaysUpdateLinks": true,
-  "showLineNumber": false
+  "showLineNumber": false,
+  "settingsPopoutWindow": false
 }

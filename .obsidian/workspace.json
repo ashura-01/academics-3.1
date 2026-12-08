@@ -13,26 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SOUL.md",
+                "file": "Networking-lab/networking-part-1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SOUL"
-            }
-          },
-          {
-            "id": "aeec6d6d7c00b01b",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "title": "networking-part-1"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -185,6 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Networking-lab/networking-part-1.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -223,10 +213,13 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "aeec6d6d7c00b01b",
+  "active": "45dde854ab63284f",
   "lastOpenFiles": [
-    "SOUL.md",
     "test.md",
+    "Networking-lab/networking-part-1.md",
+    "2026-01-01.md",
+    "2026-12-08.md",
+    "SOUL.md",
     "openID SSRF Basics.md",
     "web_exploitation/JWT-Basics.md",
     "Excalidraw/Drawing 2026-11-24 02.03.12.excalidraw.md",
@@ -250,9 +243,6 @@
     "Excalidraw/lsassexcalidraw.md",
     "password cracking/Password_attacks_on_network_services.md",
     "Excalidraw",
-    "conflict-files-obsidian-git.md",
-    "web_exploitation/s3 bucket takeover.md",
-    "password cracking/Cracking Protected Archives.md",
     "LSASS_compnents.canvas",
     "0/winlogon.canvas",
     "password cracking",
