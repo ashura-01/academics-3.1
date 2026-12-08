@@ -23,3 +23,7 @@ there are five classes: A, B, C, D, E
 | **Class C** | First byte in binary starts with `110`  | `192-223` |
 | **Class D** | First byte in binary starts with `1110` | `224-239` |
 | **Class E** | First byte in binary starts with `1111` | `240-255` |
+
+**Unicast Address:** One source to one destination (A,B & C)
+**Multicast Address:** One source to a group of destination (D)
+

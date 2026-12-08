@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "networking-part-1"
             }
+          },
+          {
+            "id": "e6a7418bb7243c0f",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-12-08 23.54.27.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-08 23.54.27.excalidraw"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -174,7 +187,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Networking-lab/networking-part-1.md",
+                "file": "Excalidraw/Drawing 2026-12-08 23.54.27.excalidraw.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -213,10 +226,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "45dde854ab63284f",
+  "active": "e6a7418bb7243c0f",
   "lastOpenFiles": [
-    "test.md",
     "Networking-lab/networking-part-1.md",
+    "Excalidraw/Drawing 2026-12-08 23.54.27.excalidraw.md",
+    "test.md",
     "2026-01-01.md",
     "2026-12-08.md",
     "SOUL.md",
@@ -241,7 +255,6 @@
     "password cracking/custom wodlists & rules.md",
     "password cracking/windows/windows_auth_system.md",
     "Excalidraw/lsassexcalidraw.md",
-    "password cracking/Password_attacks_on_network_services.md",
     "Excalidraw",
     "LSASS_compnents.canvas",
     "0/winlogon.canvas",
