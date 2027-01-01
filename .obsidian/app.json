@@ -4,5 +4,11 @@
   "attachmentFolderPath": "0",
   "alwaysUpdateLinks": true,
   "showLineNumber": false,
-  "settingsPopoutWindow": false
+  "settingsPopoutWindow": false,
+  "pdfExportSettings": {
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  }
 }
